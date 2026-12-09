@@ -73,7 +73,7 @@ class MesRealisationsPage2 extends React.Component {
             <Realisation
               picture={mood}
               description={"Mood (Next.js, TS, AWS (Amplify, Cognito, API Gateway, Lambda, DynamoDB), Tailwind CSS, Shadcn, Radix, Lucide, Framer Motion)"}
-              link={'https://main.d25ejsq31px271.amplifyapp.com/'}
+              link={'https://mood-stats.vercel.app/'}
             />
           </Col>
           <Col md={6} lg={4}>
